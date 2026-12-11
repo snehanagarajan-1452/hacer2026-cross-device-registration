@@ -1,0 +1,13 @@
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+opencv-contrib-python>=4.8
+Pillow>=9.5
+matplotlib>=3.7
+seaborn>=0.13
+torch>=2.0
+scikit-image>=0.21
+psutil
+pytest
+# only for scripts/prepare_canine.py and notebook 05:
+# openslide-python>=1.3   (+ OpenSlide binaries)

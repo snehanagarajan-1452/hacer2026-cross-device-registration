@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Classical versus Learned Local Features for Cross-Device Histopathology Registration"
+authors:
+  - {family-names: Nagarajan, given-names: Sneha, orcid: "https://orcid.org/0009-0006-0792-0151"}
+  - {family-names: Patil, given-names: Suchitra, orcid: "https://orcid.org/0000-0002-3418-806X"}
+  - {family-names: More, given-names: Nilkamal, orcid: "https://orcid.org/0000-0003-0964-9490"}
+  - {family-names: Saahil, given-names: Washim, orcid: "https://orcid.org/0009-0005-8142-6453"}
+  - {family-names: Bameta, given-names: Tripti, orcid: "https://orcid.org/0009-0005-5987-3062"}
+  - {family-names: Rane, given-names: Swapnil, orcid: "https://orcid.org/0000-0002-5374-3903"}
+year: 2026

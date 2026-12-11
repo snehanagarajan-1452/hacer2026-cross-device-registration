@@ -1,0 +1,15 @@
+CPU: Intel64 Family 6 Model 158 Stepping 13, GenuineIntel | cores: 4 physical / 8 logical | torch threads: 4 | PyTorch 2.14.0+cpu | OpenCV 5.0.0 | pairs: 100
+
+Per tile pair (two 512x512 images):
+                      median_ms  p90_ms  weights_MB  peak_extra_RAM_MB
+SIFT+RANSAC                85.9   106.3         0.0               55.6
+SuperPoint+RANSAC        1836.2  1874.7         5.0              160.0
+SuperPoint+SuperGlue     2342.8  2562.5        50.8              162.1
+
+Components:
+                   median_ms  p90_ms
+SIFT extract            80.3   100.3
+SIFT match+RANSAC        6.3     7.6
+SP extract            1833.0  1870.7
+SP NN+RANSAC             3.6     6.2
+SG match+RANSAC        506.9   708.6

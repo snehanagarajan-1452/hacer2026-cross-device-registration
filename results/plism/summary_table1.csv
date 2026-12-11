@@ -1,0 +1,10 @@
+condition,method,median_corr,median_raw,p90,fail,success_lt2px,n
+control_AT2,SIFT_1024,0.6989,0.6989,0.7286,0,1.0,1649
+control_AT2,SP_RANSAC_subpix,0.7139,0.7139,0.7558,0,1.0,1649
+control_AT2,SP_SuperGlue_subpix,0.7135,0.7135,0.7566,0,1.0,1649
+test_GT450,SIFT_1024,1.0013,1.2043,2.5638,0,0.8269,1462
+test_GT450,SP_RANSAC_subpix,1.2003,1.3743,2.6324,0,0.8037,1462
+test_GT450,SP_SuperGlue_subpix,1.1948,1.3847,2.6551,0,0.8092,1462
+test_iphone13,SIFT_1024,1.3747,3.135,2.801,0,0.7505,1110
+test_iphone13,SP_RANSAC_subpix,1.9125,3.4671,3.7085,19,0.5315,1110
+test_iphone13,SP_SuperGlue_subpix,1.831,3.3244,3.211,1,0.5793,1110

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+SuperGluePretrainedNetwork
+data/*
+!data/sample/
+results/*/tre_results_rerun.csv
+results/*/device_offset_rerun.csv
+figures/demo_*.png
+.venv*/
